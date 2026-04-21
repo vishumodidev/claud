@@ -1,0 +1,2 @@
+# claud
+claudcode setup repo
